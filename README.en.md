@@ -82,7 +82,7 @@ Each change is credited to the law that made it, at an address that cannot exist
 
 See [`LICENSE`](LICENSE). The texts come from CNLEGIS and from the Ministry of Justice's copies; neither publishes terms of use, so their reuse terms are unclear. The scripts, the history's structure, the tables and the documentation are CC0 1.0.
 
-No AI model wrote, translated or corrected legal text, and none runs when the history is built; the scripts were written by Claude Code running Claude Opus 5.5, with which the acts were chosen and their in-force days read from the official texts (see [`REPRODUCE.md`](REPRODUCE.md)).
+No AI model wrote, translated or corrected legal text, and none runs when the history is built; the scripts were written by an AI model, with which the acts were chosen and their in-force days read from the official texts (see [`REPRODUCE.md`](REPRODUCE.md)).
 
 ## Visualisations
 
