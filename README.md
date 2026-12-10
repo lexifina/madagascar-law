@@ -82,7 +82,7 @@ Chaque modification est attribuée à la loi qui l’a opérée, sous une adress
 
 Voir [`LICENSE`](LICENSE). Les textes proviennent de CNLEGIS et des copies du Ministère de la Justice ; aucun des deux ne publie de conditions d’utilisation, de sorte que les conditions de leur réutilisation sont incertaines. Les scripts, la structure de l’historique, les tableaux et la documentation sont sous licence CC0 1.0.
 
-Aucun modèle d’IA n’a rédigé, traduit ni corrigé de texte juridique, et aucun ne s’exécute lors de la construction de l’historique ; les scripts ont été écrits par Claude Code avec Claude Opus 5.5, au moyen duquel les textes ont été choisis et leurs dates d’entrée en vigueur relevées dans les textes officiels (voir [`REPRODUCE.md`](REPRODUCE.md)).
+Aucun modèle d’IA n’a rédigé, traduit ni corrigé de texte juridique, et aucun ne s’exécute lors de la construction de l’historique ; les scripts ont été écrits par an AI model avec an AI model, au moyen duquel les textes ont été choisis et leurs dates d’entrée en vigueur relevées dans les textes officiels (voir [`REPRODUCE.md`](REPRODUCE.md)).
 
 Ceci est une traduction de la version anglaise ([README.en.md](README.en.md)) ; en cas de divergence, la version anglaise fait foi.
 
